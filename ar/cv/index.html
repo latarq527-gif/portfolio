@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علاء طارق — السيرة الذاتية</title>
+<meta name="description" content="السيرة الذاتية لعلاء طارق، مهندس أتمتة بالذكاء الاصطناعي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="cv">
+  <div class="cv-toolbar">
+    <a class="btn btn-ghost" href="/ar/">→ الرئيسية</a>
+    <a class="btn btn-primary" href="/Alaa-Tarek-CV.pdf" download>تحميل PDF (إنجليزي)</a>
+    <button class="btn btn-ghost" onclick="window.print()">طباعة</button>
+    <a class="btn btn-ghost" href="/cv/" hreflang="en">English</a>
+  </div>
+
+  <h1>علاء طارق</h1>
+  <p class="sub">مهندس أتمتة بالذكاء الاصطناعي · Python وLangChain وLangGraph وn8n</p>
+  <p class="contact">
+    <a href="mailto:latarq527@gmail.com">latarq527@gmail.com</a> ·
+    <a href="https://github.com/latarq527-gif">github.com/latarq527-gif</a> ·
+    مصر · عن بُعد
+  </p>
+
+  <h2>الملخص</h2>
+  <p>مهندس أتمتة بالذكاء الاصطناعي أبني أنظمة LLM تصمد خارج العرض التجريبي: وكلاء بأدوات حقيقية، واسترجاع بمجموعة تقييم، وخدمات فيها تتبع وحساب تكلفة وحدود أمان. أعمل بشكل حر منذ منتصف ٢٠٢٥ بـn8n وLangChain وPython. وأنا طالب صيدلة في السنة الرابعة، ولهذا الاقتباس المستند إلى المصدر ورفض الإجابة عند غياب الدليل يهمّاني أكثر من صياغة كلام جميل.</p>
+
+  <h2>الخبرة</h2>
+  <div class="item">
+    <div class="item-head"><strong>مهندس أتمتة بالذكاء الاصطناعي (عمل حر) · مستقل</strong><span>يونيو ٢٠٢٥ — الآن</span></div>
+    <ul>
+      <li>أبني أتمتة وworkflows LLM بـn8n وLangChain وPython لفرق صغيرة: معالجة مستندات، واسترجاع من مستندات خاصة، وتوجيه مهام بالوكلاء.</li>
+      <li>أطوّر وأصون pdf-to-visuals، أداة مفتوحة المصدر في المتصفح تحوّل PDF وWord وPowerPoint إلى ملخصات وخرائط ذهنية ومواد مذاكرة، ولها مجموعة تيستات.</li>
+      <li>أنشر ai-agent-workflows: اثنان من workflows n8n (RAG على PDF بإجابات موثقة، ووكيل بأدوات وذاكرة) وسكربت LangChain RAG يعمل بدون مفتاح API.</li>
+      <li>أصمم التقييم قبل أي ادعاء بنتيجة: كل رقم منشور جاي من تشغيل فعلي وتقريره الخام مرفوع مع الكود.</li>
+    </ul>
+  </div>
+
+  <h2>مشاريع مختارة</h2>
+  <div class="item">
+    <div class="item-head"><strong>llmops-gateway</strong><span>FastAPI · Python · Prometheus · Docker</span></div>
+    <p>بوابة LLM جاهزة للإنتاج: شجرة spans لكل طلب، وحساب التوكنز والتكلفة بالدولار، وتحديد معدل الطلبات لكل عميل، وكاش للردود، ومقاييس Prometheus، ولوحة Grafana، مع Docker وCI.</p>
+    <p><em>القياس:</em> ٣٤٧ طلب/ث بذاكرة باردة و٤٤٦ ساخنة على vCPU واحد؛ p95 = 9.3 مللي ثانية؛ ٥٢ تيست.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>rag-eval-lab</strong><span>RAG · تقييم · BM25 · Python</span></div>
+    <p>نظام RAG للإجابة من ١٥٩ صفحة توثيق حقيقية بثلاثة مسترجعات، ومجموعة أسئلة ذهبية موسومة يدويًا، وبوابة جودة في CI.</p>
+    <p><em>القياس:</em> recall@5 = 86.2% وMRR = 0.676 على ٣٥ سؤالًا؛ وفشل الامتناع عن الإجابة منشور لا مخفي.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>support-triage-agent</strong><span>LangGraph · أدوات · تقييم</span></div>
+    <p>وكيل LangGraph بأدوات حقيقية وحد صلب للموافقة البشرية على أي استرجاع فوق ٢٠٠ دولار، مفروض في الـgraph وفي الأداة، ومثبت بالتيستات.</p>
+    <p><em>القياس:</em> دقة 90% على ٢٠ تذكرة موسومة؛ صفر استرجاع غير آمن.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>doc-pipeline</strong><span>Python · NLP · Graphviz</span></div>
+    <p>تحويل PDF أو Markdown إلى ملخص وبطاقات وخريطة معرفة، بتقييم مقابل عناوين المستند نفسه؛ وكل إجابة بطاقة مقتطف حرفي من النص.</p>
+    <p><em>القياس:</em> تغطية الملخص 88.5%، وتغطية البطاقات 97.6%، وصفر بطاقة غير مستندة.</p>
+  </div>
+
+  <h2>التعليم</h2>
+  <div class="item">
+    <div class="item-head"><strong>بكالوريوس الصيدلة الإكلينيكية · جامعة النهضة</strong><span>متوقع ٢٠٢٨</span></div>
+    <ul>
+      <li>طالب في السنة الرابعة</li>
+      <li>الصيدلة الإكلينيكية والفارماكولوجي وتقييم الأدلة العلمية</li>
+    </ul>
+  </div>
+
+  <h2>الشهادات</h2>
+  <ul>
+    <li>برنامج McKinsey Forward</li>
+    <li>ALX AiCE — أساسيات مهنة الذكاء الاصطناعي</li>
+    <li>Anthropic AI Fluency</li>
+    <li>ALX Virtual Assistant</li>
+    <li>Google وUdemy — الذكاء الاصطناعي والأتمتة</li>
+  </ul>
+
+  <h2>المهارات</h2>
+  <p>Python · LangChain · LangGraph · n8n · FastAPI · RAG · تقييم الجودة · Docker · Git · SQL · واجهات LLM · هندسة الأوامر</p>
+
+  <h2>اللغات</h2>
+  <p>العربية — اللغة الأم · الإنجليزية — احترافي</p>
+</div>
+</body>
+</html>

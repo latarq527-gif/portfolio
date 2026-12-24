@@ -1,114 +1,194 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alaa Tarek — AI automation engineer</title>
-<meta name="description" content="Alaa Tarek: AI automation engineer. Agents with real tools, RAG with evaluation suites, services you can measure.">
-<style>
-  :root {
-    --bg: #fbfbfd; --ink: #14171f; --muted: #5d6470; --line: #e4e7ee;
-    --card: #ffffff; --accent: #2f5bea; --accent-soft: #eef2fe; --ok: #0f7b52;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0f1116; --ink:#eceff5; --muted:#a2a9b8; --line:#242936; --card:#151922; --accent:#7d9bff; --accent-soft:#1b2233; --ok:#5fd3a3; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 56px 22px 80px; }
-  header h1 { font-size: clamp(30px, 5vw, 44px); line-height:1.15; margin:0 0 10px; letter-spacing:-0.02em; }
-  .lede { font-size: 19px; color: var(--muted); max-width: 62ch; margin: 0 0 18px; }
-  .chips { display:flex; flex-wrap:wrap; gap:8px; margin: 18px 0 8px; }
-  .chip { font-size: 13px; padding: 5px 11px; border:1px solid var(--line); border-radius: 999px; color: var(--muted); background: var(--card); }
-  .links { display:flex; gap:14px; flex-wrap:wrap; margin-top:22px; }
-  .btn { display:inline-block; text-decoration:none; color:#fff; background:var(--accent); padding:10px 16px; border-radius:10px; font-weight:600; font-size:14px; }
-  .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
-  section { margin-top: 56px; }
-  h2 { font-size: 22px; margin: 0 0 6px; letter-spacing:-0.01em; }
-  .sub { color: var(--muted); margin: 0 0 22px; font-size: 15px; }
-  .grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
-  .card h3 { margin:0 0 6px; font-size:17px; }
-  .card h3 a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); }
-  .card p { margin:0 0 14px; color:var(--muted); font-size:14.5px; }
-  .metrics { display:flex; flex-wrap:wrap; gap:8px; }
-  .metric { font-size:13px; background:var(--accent-soft); color:var(--ink); padding:5px 10px; border-radius:8px; }
-  .metric b { color: var(--accent); }
-  ul.plain { margin:0; padding-left: 18px; color: var(--muted); }
-  ul.plain li { margin-bottom: 8px; }
-  .ar { direction: rtl; text-align: right; }
-  .ar ul.plain { padding-left:0; padding-right:18px; }
-  footer { margin-top:64px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
-  a { color: var(--accent); }
-</style>
+<title>Alaa Tarek — AI Automation Engineer</title>
+<meta name="description" content="AI automation engineer building LLM agents, RAG systems with real evaluation suites, and production services you can measure.">
+<meta property="og:title" content="Alaa Tarek — AI Automation Engineer">
+<meta property="og:description" content="Agents with real tools, RAG with evaluation suites, and services with tracing, cost accounting and guardrails.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+  (function () {
+    var saved = localStorage.getItem('theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+    else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+  })();
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/">alaa tarek</a>
+    <nav class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="/cv/">CV</a>
+      <a class="keep" href="/ar/" hreflang="ar">العربية</a>
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle colour scheme">◐</button>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> open to remote AI engineering roles</span>
     <h1>Alaa Tarek</h1>
-    <p class="lede">AI automation engineer. I build LLM systems that survive production: agents with real tools, RAG with evaluation suites, and services you can measure.</p>
+    <p class="role">AI Automation Engineer · Python, LangChain, LangGraph, n8n</p>
+    <p class="pitch">I build LLM systems that hold up outside a demo: agents with real tools, retrieval with an evaluation suite, and services with tracing, cost accounting and guardrails. Every result I publish comes with the run that produced it.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="/cv/">Download CV</a>
+      <a class="btn btn-ghost" href="https://github.com/latarq527-gif" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-ghost" href="#projects">See the projects</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><span class="num">01</span><h2>About</h2></div>
+    <p class="lead">I freelance in AI automation since mid-2025, building automation and LLM workflows with n8n, LangChain and Python for small teams: document processing, retrieval over private documents, and agentic task routing. I am also a fourth-year PharmD student, which is why grounded citations and refusing to answer when the evidence is missing matter to me more than fluent prose.</p>
     <div class="chips">
       <span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">LangGraph</span>
-      <span class="chip">n8n</span><span class="chip">FastAPI</span><span class="chip">RAG</span><span class="chip">Evals</span>
+      <span class="chip">n8n</span><span class="chip">FastAPI</span><span class="chip">RAG</span>
+      <span class="chip">Evaluation</span><span class="chip">Docker</span><span class="chip">Git</span>
+      <span class="chip">SQL</span><span class="chip">LLM APIs</span><span class="chip">Prompt engineering</span>
     </div>
-    <div class="links">
-      <a class="btn" href="https://github.com/latarq527-gif">GitHub</a>
-      <a class="btn ghost" href="#ar">العربية</a>
-    </div>
-  </header>
+  </div>
+</section>
 
-  <section>
-    <h2>What I've built</h2>
-    <p class="sub">Four projects, each with working code, tests, CI, and numbers measured by running them — the raw reports are committed next to the code.</p>
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head"><span class="num">02</span><h2>Projects</h2></div>
+    <p class="lead">Working code, tests, CI, and numbers measured by running them — the raw reports are committed next to the code.</p>
     <div class="grid">
-      <div class="card">
-        <h3><a href="https://github.com/latarq527-gif/llmops-gateway">llmops-gateway</a></h3>
-        <p>A production LLM gateway: per-request tracing, cost accounting, per-client rate limiting, Prometheus metrics, a SQLite ledger and a Grafana dashboard.</p>
-        <div class="metrics"><span class="metric"><b>347</b> req/s cold</span><span class="metric"><b>446</b> req/s warm</span><span class="metric">p95 <b>9.3 ms</b></span><span class="metric"><b>52</b> tests</span></div>
+
+      <article class="card">
+        <h3><a href="https://github.com/latarq527-gif/llmops-gateway" target="_blank" rel="noopener">llmops-gateway</a></h3>
+        <p>A production LLM gateway: a span tree per request, token and USD cost accounting, per-client rate limiting, a response cache, Prometheus metrics and a Grafana dashboard.</p>
+        <div class="metrics"><span class="metric">347 req/s cold</span><span class="metric">446 req/s warm</span><span class="metric">p95 9.3 ms</span></div>
+        <p class="stack">FastAPI · Python · Prometheus · Docker</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/latarq527-gif/rag-eval-lab" target="_blank" rel="noopener">rag-eval-lab</a></h3>
+        <p>Retrieval-augmented QA over 159 pages of real documentation, with three retrievers, a hand-labelled gold set, and a CI gate that fails the build when retrieval quality drops.</p>
+        <div class="metrics"><span class="metric">recall@5 86.2%</span><span class="metric">MRR 0.676</span><span class="metric">35 questions</span></div>
+        <p class="stack">RAG · Evals · BM25 · Python</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/latarq527-gif/support-triage-agent" target="_blank" rel="noopener">support-triage-agent</a></h3>
+        <p>A LangGraph agent with real tools and a hard human-approval boundary: refunds above 200 USD stop at an approval node, the refund tool refuses the amount too, and tests prove both.</p>
+        <div class="metrics"><span class="metric">90% action accuracy</span><span class="metric">20 tickets</span><span class="metric">0 unsafe refunds</span></div>
+        <p class="stack">LangGraph · Tool calling · Evals</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/latarq527-gif/doc-pipeline" target="_blank" rel="noopener">doc-pipeline</a></h3>
+        <p>PDF or Markdown into a summary, flashcards and a concept map, scored against the document's own headings. Every flashcard answer is a verbatim span of the source.</p>
+        <div class="metrics"><span class="metric">88.5% summary</span><span class="metric">97.6% cards</span><span class="metric">0 ungrounded</span></div>
+        <p class="stack">Python · NLP · Graphviz</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/latarq527-gif/pdf-to-visuals" target="_blank" rel="noopener">pdf-to-visuals</a></h3>
+        <p>An open-source browser tool that turns PDFs, Word and PowerPoint files into summaries, mind maps, flashcards and study material. No account and no key required.</p>
+        <p class="stack">JavaScript · LLM APIs</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/latarq527-gif/ai-agent-workflows" target="_blank" rel="noopener">ai-agent-workflows</a></h3>
+        <p>Two importable n8n workflows (a PDF RAG agent with cited answers, and a tool-using agent with memory) plus a LangChain RAG script that runs without a key.</p>
+        <p class="stack">n8n · LangChain · RAG</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><span class="num">03</span><h2>Experience</h2></div>
+    <div class="role">
+      <div class="role-head">
+        <h3>AI Automation Engineer (freelance) · Independent</h3>
+        <span class="when">Jun 2025 — Present</span>
       </div>
-      <div class="card">
-        <h3><a href="https://github.com/latarq527-gif/rag-eval-lab">rag-eval-lab</a></h3>
-        <p>RAG over 159 real documentation pages, with three retrievers, a hand-labelled gold set and a CI gate that fails when quality drops.</p>
-        <div class="metrics"><span class="metric">recall@5 <b>86.2%</b></span><span class="metric">MRR <b>0.676</b></span><span class="metric"><b>35</b> questions</span></div>
+      <ul>
+        <li>Build automation and LLM workflows with n8n, LangChain and Python for small teams: document processing, retrieval over private documents, and agentic task routing.</li>
+        <li>Shipped and maintain <strong>pdf-to-visuals</strong>, an open-source browser tool that converts PDF, Word and PowerPoint files into summaries, mind maps and study material, with its own test suite.</li>
+        <li>Publish <strong>ai-agent-workflows</strong>: two importable n8n workflows (PDF RAG with cited answers, tool-using agent with memory) and a LangChain RAG script that runs without an API key.</li>
+        <li>Design the evaluation for each project before claiming a result: every published number comes from a run whose raw report is committed next to the code.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head"><span class="num">04</span><h2>Education, certifications and languages</h2></div>
+    <div class="band">
+      <div>
+        <h3>Education</h3>
+        <div class="role" style="border:0;padding:0">
+          <div class="role-head">
+            <h3 style="font-size:16px">PharmD, Clinical Pharmacy · Nahda University (NUB)</h3>
+            <span class="when">Expected 2028</span>
+          </div>
+          <ul>
+            <li>Fourth-year student</li>
+            <li>Clinical pharmacy, pharmacology and evidence appraisal coursework</li>
+          </ul>
+        </div>
       </div>
-      <div class="card">
-        <h3><a href="https://github.com/latarq527-gif/support-triage-agent">support-triage-agent</a></h3>
-        <p>A LangGraph agent with real tools and a hard human-approval boundary: refunds above 200 USD stop at an approval node, and the tool refuses them too.</p>
-        <div class="metrics"><span class="metric"><b>90%</b> action accuracy</span><span class="metric"><b>20</b> labelled tickets</span><span class="metric"><b>0</b> unsafe refunds</span></div>
+      <div>
+        <h3>Certifications</h3>
+        <ul class="plain">
+          <li>McKinsey Forward Program</li>
+          <li>ALX AiCE — AI Career Essentials</li>
+          <li>Anthropic AI Fluency</li>
+          <li>ALX Virtual Assistant</li>
+          <li>Google and Udemy — AI and Automation</li>
+        </ul>
       </div>
-      <div class="card">
-        <h3><a href="https://github.com/latarq527-gif/doc-pipeline">doc-pipeline</a></h3>
-        <p>PDF or Markdown to a summary, flashcards and a concept map — scored against the document's own headings, with every card answer a verbatim span of the source.</p>
-        <div class="metrics"><span class="metric">summary <b>88.5%</b></span><span class="metric">cards <b>97.6%</b></span><span class="metric"><b>0</b> ungrounded</span></div>
+      <div>
+        <h3>Languages</h3>
+        <ul class="plain">
+          <li>Arabic <span class="lvl">Native</span></li>
+          <li>English <span class="lvl">Professional</span></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section>
-    <h2>How I work</h2>
-    <ul class="plain">
-      <li><b>Measure, then claim.</b> Every number in a README comes from a run whose raw report is committed next to it. Bad metrics are published with the plan to fix them.</li>
-      <li><b>Guardrails are code, not promises.</b> Money-moving actions stop at an approval node, the tool underneath refuses the amount, and a test proves both.</li>
-      <li><b>Small, readable layers.</b> Config from the environment, one seam per external dependency, no secrets in the repository.</li>
-    </ul>
-  </section>
+</main>
 
-  <section class="ar" id="ar" lang="ar" dir="rtl">
-    <h2>علاء طارق</h2>
-    <p class="sub">مهندس أتمتة بالذكاء الاصطناعي. أبني أنظمة LLM تشتغل فعلًا في الإنتاج: وكلاء بأدوات حقيقية، RAG مع تقييم جودة، وخدمات قابلة للقياس.</p>
-    <ul class="plain">
-      <li><b>أقيس قبل ما أدّعي.</b> كل رقم في أي README جاي من تشغيل فعلي، وتقريره الخام مرفوع مع الكود. ولو المؤشر وحش بيتكتب مع خطة إصلاحه.</li>
-      <li><b>الحدود الأمنية كود مش كلام.</b> أي عملية مالية بتتوقف عند موافقة بشرية، والأداة نفسها بترفض المبلغ، وفيه تيست بيثبت الاتنين.</li>
-      <li><b>طبقات صغيرة ومقروءة.</b> الإعدادات من البيئة، وواجهة واحدة لكل خدمة خارجية، ومفيش أي سر في الكود.</li>
-    </ul>
-    <p class="sub">أربع مشاريع كاملة بالأرقام فوق: بوابة LLM، وRAG مع تقييم، ووكيل دعم بحدود أمان، وpipeline مستندات. كلها مفتوحة المصدر على جيت هاب.</p>
-  </section>
+<footer>
+  <div class="wrap">
+    <p>Alaa Tarek · AI automation engineer · Egypt, remote.
+      <a href="mailto:latarq527@gmail.com">latarq527@gmail.com</a> ·
+      <a href="https://github.com/latarq527-gif" target="_blank" rel="noopener">github.com/latarq527-gif</a> ·
+      <a href="/ar/">العربية</a>
+    </p>
+  </div>
+</footer>
 
-  <footer>
-    <span>Alaa Tarek · AI automation · open to remote AI engineering roles</span>
-    <span><a href="https://github.com/latarq527-gif">github.com/latarq527-gif</a></span>
-  </footer>
-</div>
+<script>
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', current);
+    localStorage.setItem('theme', current);
+  });
+</script>
 </body>
 </html>

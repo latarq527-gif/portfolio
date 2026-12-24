@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alaa Tarek — CV</title>
+<meta name="description" content="CV of Alaa Tarek, AI automation engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="cv">
+  <div class="cv-toolbar">
+    <a class="btn btn-ghost" href="/">← Home</a>
+    <a class="btn btn-primary" href="/Alaa-Tarek-CV.pdf" download>Download PDF</a>
+    <button class="btn btn-ghost" onclick="window.print()">Print</button>
+    <a class="btn btn-ghost" href="/ar/cv/" hreflang="ar">العربية</a>
+  </div>
+
+  <h1>Alaa Tarek</h1>
+  <p class="sub">AI Automation Engineer · Python, LangChain, LangGraph, n8n</p>
+  <p class="contact">
+    <a href="mailto:latarq527@gmail.com">latarq527@gmail.com</a> ·
+    <a href="https://github.com/latarq527-gif">github.com/latarq527-gif</a> ·
+    Egypt · remote
+  </p>
+
+  <h2>Summary</h2>
+  <p>AI automation engineer building LLM systems that hold up outside a demo: agents with real tools, retrieval with an evaluation suite, and services with tracing, cost accounting and guardrails. Freelancing since mid-2025 with n8n, LangChain and Python. Fourth-year PharmD student, which is why grounded citations and refusing to answer when the evidence is missing matter more than fluent prose.</p>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="item-head"><strong>AI Automation Engineer (freelance) · Independent</strong><span>Jun 2025 — Present</span></div>
+    <ul>
+      <li>Build automation and LLM workflows with n8n, LangChain and Python for small teams: document processing, retrieval over private documents, agentic task routing.</li>
+      <li>Shipped and maintain pdf-to-visuals, an open-source browser tool converting PDF, Word and PowerPoint into summaries, mind maps and study material, with its own test suite.</li>
+      <li>Publish ai-agent-workflows: two importable n8n workflows (PDF RAG with cited answers; tool-using agent with memory) and a LangChain RAG script that runs without a key.</li>
+      <li>Design the evaluation before claiming a result: every published number comes from a run whose raw report is committed next to the code.</li>
+    </ul>
+  </div>
+
+  <h2>Selected projects</h2>
+  <div class="item">
+    <div class="item-head"><strong>llmops-gateway</strong><span>FastAPI · Python · Prometheus · Docker</span></div>
+    <p>Production LLM gateway: span tree per request, token and USD cost accounting, per-client rate limiting, response cache, Prometheus metrics, Grafana dashboard, Docker and CI.</p>
+    <p><em>Measured:</em> 347 req/s cold and 446 req/s warm on 1 vCPU; p95 9.3 ms; 52 tests.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>rag-eval-lab</strong><span>RAG · Evals · BM25 · Python</span></div>
+    <p>Retrieval-augmented QA over 159 pages of real documentation with three retrievers, a hand-labelled gold set, and a CI quality gate.</p>
+    <p><em>Measured:</em> recall@5 86.2%, MRR 0.676 on 35 labelled questions; the abstention failure is reported, not hidden.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>support-triage-agent</strong><span>LangGraph · Tool calling · Evals</span></div>
+    <p>LangGraph agent with real tools and a hard human-approval boundary on refunds above 200 USD, enforced by the graph and by the tool, proven by tests.</p>
+    <p><em>Measured:</em> 90% action accuracy on 20 labelled tickets; zero unsafe refunds.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>doc-pipeline</strong><span>Python · NLP · Graphviz</span></div>
+    <p>PDF or Markdown into a summary, flashcards and a concept map, scored against the document's own headings; every card answer is a verbatim span of the source.</p>
+    <p><em>Measured:</em> 88.5% summary coverage, 97.6% card coverage, zero ungrounded cards.</p>
+  </div>
+
+  <h2>Education</h2>
+  <div class="item">
+    <div class="item-head"><strong>PharmD, Clinical Pharmacy · Nahda University (NUB)</strong><span>Expected 2028</span></div>
+    <ul>
+      <li>Fourth-year student</li>
+      <li>Clinical pharmacy, pharmacology and evidence appraisal coursework</li>
+    </ul>
+  </div>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li>McKinsey Forward Program</li>
+    <li>ALX AiCE — AI Career Essentials</li>
+    <li>Anthropic AI Fluency</li>
+    <li>ALX Virtual Assistant</li>
+    <li>Google and Udemy — AI and Automation</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <p>Python · LangChain · LangGraph · n8n · FastAPI · RAG · evaluation · Docker · Git · SQL · LLM APIs · prompt engineering</p>
+
+  <h2>Languages</h2>
+  <p>Arabic — native · English — professional</p>
+</div>
+</body>
+</html>
