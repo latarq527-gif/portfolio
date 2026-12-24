@@ -1,3 +1,4 @@
+html, body { overflow-x: hidden; }
 :root {
   --bg: #ffffff;
   --bg-soft: #f6f7f9;
@@ -204,6 +205,8 @@ footer a { color: var(--accent); text-decoration: none; }
 
 @media (max-width: 640px) {
   body { font-size: 16px; }
+  .wrap { padding: 0 18px; }
+  .topbar-inner { padding: 10px 16px; gap: 10px; }
   .hero { padding: 56px 0 40px; }
   .nav a:not(.keep) { display: none; }
   section { padding: 44px 0; }
